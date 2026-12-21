@@ -1,1 +1,5 @@
-# CS-255-Systems-Analysis-and-design
+DriverPass is a client who wanted a system that would allow users to book driving lessons and exams through a web application. This application needed to be able to handle payments, assign roles to users based on access, maintain security and run on any modern internet connected browser.
+I think I have a good grasp of the requirements that a system needs and can lay them out well for a client.
+I think with the knowledge I have now I would be much more effective and efficient at creating meaningful diagrams. I think I could improve on the layout and smoothness of the diagram I made if I were to go back now
+Most of the users needs came from the interview transcript. The right questions did very well at laying out the requirements needed to design this system. These are so important to consider because if the system does not meet the needs of the client, there is no need to create the system. If it does not serve a purpose for the client then the system did not need created to begin with.
+To design software, the best approach to me is to gather requirements from the client then review them with client to confirm what you have matches what they need. Then go through diagramming to layout different use cases and layout the entire system in diagrams. Only after that can development begin.
